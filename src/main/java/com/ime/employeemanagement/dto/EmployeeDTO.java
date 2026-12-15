@@ -4,11 +4,14 @@ package com.ime.employeemanagement.dto;
 //  from the client (Postman) and sends back in responses.
 
 import jakarta.validation.constraints.*;
+import lombok.Getter;
+import lombok.Setter;
 
 import java.math.BigDecimal;
 import java.time.LocalDate;
 
-
+@Getter
+@Setter
 public class EmployeeDTO {
 
     private Long id;

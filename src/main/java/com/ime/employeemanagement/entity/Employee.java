@@ -5,12 +5,18 @@ import jakarta.persistence.Column;
 import jakarta.persistence.*;
 
 import java.math.BigDecimal;
+import java.time.LocalDate;
 
+import lombok.Getter;
+import lombok.Setter;
 //Entity Contains all the data regarding the entities present in the database.
-
+//Lombok: @Getter and @Setter generate getX() and setX() methods
+//for every field at compile time, so we don't write them by hand.
 
 @Entity
 @Table(name = "employees")
+@Getter
+@Setter
 
 public class Employee {
     @Id
@@ -42,7 +48,7 @@ public class Employee {
     private BigDecimal salary;
 
     @Column(name = "joining_date")
-    private String joiningDate;
+    private LocalDate joiningDate;
 
     @Column(name = "status")
     private String status;
